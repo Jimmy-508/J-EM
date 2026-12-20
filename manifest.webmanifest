@@ -1,0 +1,1 @@
+{"background_color": "#05071a", "description": "厄斯特實驗、長直導線、螺線型線圈、右手開掌定則互動教具，離線可玩。", "display": "standalone", "icons": [{"purpose": "any maskable", "sizes": "any", "src": "icon.svg", "type": "image/svg+xml"}], "lang": "zh-Hant", "name": "電流磁效應 J-EM", "orientation": "any", "scope": "./", "short_name": "J-EM", "start_url": "./", "theme_color": "#05071a"}
